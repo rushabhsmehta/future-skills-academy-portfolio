@@ -1,0 +1,5 @@
+'use client';import{useState,useEffect}from'react';import Link from'next/link';import{Menu,X}from'lucide-react';
+export default function Navbar(){const[scrolled,setScrolled]=useState(false);const[menuOpen,setMenuOpen]=useState(false);
+useEffect(()=>{const fn=()=>setScrolled(window.scrollY>50);window.addEventListener('scroll',fn);return()=>window.removeEventListener('scroll',fn)},[]);
+const links=[{href:'/',label:'Home'},{href:'/courses',label:'Courses'},{href:'/instructors',label:'Instructors'},{href:'/enroll',label:'Enroll'},{href:'/contact',label:'Contact'}];
+return(<nav className={`navbar ${scrolled?'scrolled':''}`}><div className="container"><Link href="/"className="nav-logo">FutureSkills</Link><div className={`nav-links ${menuOpen?'open':''}`}>{links.map(l=><Link key={l.href}href={l.href}className="nav-link"onClick={()=>setMenuOpen(false)}>{l.label}</Link>)}<Link href="/enroll"className="nav-cta"onClick={()=>setMenuOpen(false)}>Start Learning</Link></div><button className="nav-toggle"onClick={()=>setMenuOpen(!menuOpen)}aria-label="Menu">{menuOpen?<X size={24}/>:<Menu size={24}/>}</button></div></nav>);}

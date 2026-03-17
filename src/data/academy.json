@@ -1,0 +1,185 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Full-Stack Web Development",
+      "instructor": "Rahul Mehta",
+      "price": 14999,
+      "originalPrice": 24999,
+      "duration": "16 weeks",
+      "level": "Beginner to Advanced",
+      "students": 2850,
+      "rating": 4.9,
+      "category": "development",
+      "description": "Master HTML, CSS, JavaScript, React, Node.js, and databases. Build 10+ real-world projects and deploy to production.",
+      "modules": 48,
+      "icon": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 2,
+      "title": "Data Science & Machine Learning",
+      "instructor": "Dr. Priya Sharma",
+      "price": 18999,
+      "originalPrice": 29999,
+      "duration": "20 weeks",
+      "level": "Intermediate",
+      "students": 1920,
+      "rating": 4.8,
+      "category": "data-science",
+      "description": "Python, Pandas, Scikit-learn, TensorFlow, and real ML projects. From data analysis to deep learning deployment.",
+      "modules": 56,
+      "icon": "https://images.unsplash.com/photo-1551288049-bbbda5366392?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Design Masterclass",
+      "instructor": "Anisha Roy",
+      "price": 9999,
+      "originalPrice": 16999,
+      "duration": "12 weeks",
+      "level": "Beginner",
+      "students": 3200,
+      "rating": 4.9,
+      "category": "design",
+      "description": "Figma, prototyping, user research, design systems, and portfolio development with industry mentorship.",
+      "modules": 36,
+      "icon": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 4,
+      "title": "Cloud Computing & DevOps",
+      "instructor": "Vikram Patel",
+      "price": 16999,
+      "originalPrice": 27999,
+      "duration": "14 weeks",
+      "level": "Intermediate",
+      "students": 1450,
+      "rating": 4.7,
+      "category": "development",
+      "description": "AWS, Docker, Kubernetes, CI/CD pipelines, and infrastructure as code. Get cloud-certified.",
+      "modules": 42,
+      "icon": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 5,
+      "title": "Digital Marketing Pro",
+      "instructor": "Sneha Kapoor",
+      "price": 7999,
+      "originalPrice": 13999,
+      "duration": "10 weeks",
+      "level": "Beginner",
+      "students": 4100,
+      "rating": 4.6,
+      "category": "marketing",
+      "description": "SEO, Google Ads, Social Media, Email Marketing, Analytics, and growth hacking strategies.",
+      "modules": 30,
+      "icon": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 6,
+      "title": "Cybersecurity Fundamentals",
+      "instructor": "Arjun Nair",
+      "price": 12999,
+      "originalPrice": 21999,
+      "duration": "12 weeks",
+      "level": "Intermediate",
+      "students": 980,
+      "rating": 4.8,
+      "category": "development",
+      "description": "Network security, ethical hacking, penetration testing, and incident response. CompTIA aligned.",
+      "modules": 38,
+      "icon": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "instructors": [
+    {
+      "id": 1,
+      "name": "Rahul Mehta",
+      "role": "Lead Web Dev Instructor",
+      "experience": "12 years",
+      "expertise": "React, Node.js, System Design",
+      "bio": "Ex-Google engineer with 12 years in web development. Has trained 10,000+ students and built products used by millions.",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy1",
+      "students": 10000,
+      "rating": 4.9
+    },
+    {
+      "id": 2,
+      "name": "Dr. Priya Sharma",
+      "role": "Data Science Lead",
+      "experience": "15 years",
+      "expertise": "ML, Deep Learning, Python",
+      "bio": "PhD from IIT Delhi, former research scientist at Microsoft. Published 20+ papers in top AI conferences.",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy2",
+      "students": 5000,
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "name": "Anisha Roy",
+      "role": "Design Director",
+      "experience": "10 years",
+      "expertise": "UI/UX, Figma, Design Systems",
+      "bio": "Award-winning designer who's led design teams at Flipkart and Swiggy. Passionate about design education.",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy3",
+      "students": 8000,
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "name": "Vikram Patel",
+      "role": "DevOps Architect",
+      "experience": "11 years",
+      "expertise": "AWS, Kubernetes, CI/CD",
+      "bio": "AWS Solutions Architect Professional. Led cloud transformations for Fortune 500 companies.",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy4",
+      "students": 3500,
+      "rating": 4.7
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Kavya Reddy",
+      "role": "Software Engineer at Infosys",
+      "comment": "The Full-Stack course changed my career trajectory. Went from a non-tech background to a software engineer role in 6 months!",
+      "course": "Full-Stack Web Dev",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy5",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Siddharth Gupta",
+      "role": "Data Analyst at Wipro",
+      "comment": "Dr. Priya's teaching is exceptional. The projects are industry-level and the mentor support is outstanding.",
+      "course": "Data Science & ML",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy6",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Riya Patel",
+      "role": "UX Designer at Razorpay",
+      "comment": "Anisha's design course is a masterpiece. My portfolio after this course landed me 3 job offers!",
+      "course": "UI/UX Design",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy7",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Deepak Jain",
+      "role": "Digital Marketer, Freelancer",
+      "comment": "Started freelancing after completing the Digital Marketing course. Now earning 5x my previous salary!",
+      "course": "Digital Marketing",
+      "avatar": "https://i.pravatar.cc/150?u=future-skills-academy8",
+      "rating": 4
+    }
+  ],
+  "stats": {
+    "students": "25,000+",
+    "courses": "50+",
+    "instructors": "20+",
+    "placements": "92%",
+    "rating": "4.8"
+  }
+}
